@@ -1,0 +1,1 @@
+# maixcam_mode_switch
